@@ -163,7 +163,11 @@ header h1{margin:0;font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;
 
 
 <style>
-.outage-areas{margin:10px 12px 0;padding:11px 14px;background:#fff;border:1px solid #e4c78f;border-left:4px solid #d99b28;border-radius:10px;box-shadow:0 2px 8px #102b3c08}
+.outage-areas{grid-column:1/-1;margin:2px 0 0;padding:9px 12px;background:#102536;border:1px solid #294454;border-left:3px solid #d99b28;border-radius:8px;box-shadow:none}
+.outage-areas-head strong{color:#f0c36f}
+.outage-areas-head span,.outage-area-note{color:#a9bdc8}
+.outage-area{background:#1b3446;border-color:#365264;color:#f3f7fa}
+.outage-area small{color:#b7c8d1}
 .outage-areas-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
 .outage-areas-head strong{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7a5010}
 .outage-areas-head span{font-size:10px;color:#647887}
@@ -171,7 +175,7 @@ header h1{margin:0;font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;
 .outage-area{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;border-radius:7px;background:#fff7e8;border:1px solid #f0dfbf;color:#583c12;font-size:11px;font-weight:650}
 .outage-area small{font-size:9px;font-weight:500;color:#806b49}
 .outage-area-note{margin:7px 0 0;font-size:10px;color:#647887}
-@media(max-width:760px){.outage-areas{margin:8px 8px 0}.outage-area{font-size:10px;padding:5px 7px}}
+@media(max-width:760px){.outage-areas{margin:0}.outage-area{font-size:10px;padding:5px 7px}}
 </style>
 </style>
 </head>
@@ -211,8 +215,7 @@ header h1{margin:0;font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;
       <label class="chk" for="raio">Raio de análise</label><select id="raio" style="width:auto"><option value="0">Desligado</option><option value="500">500 m</option><option value="1000" selected>1 km</option><option value="1500">1,5 km</option><option value="2000">2 km</option></select>
       <button class="btn ghost" id="fit" type="button">Enquadrar mapa</button><span class="status" id="geo" role="status"></span>
     </div>
-  </section>
-  <section class="outage-areas" aria-label="Áreas com falta de energia reportada hoje">
+<section class="outage-areas" aria-label="Áreas com falta de energia reportada hoje">
 <div class="outage-areas-head"><strong>Áreas com falta de energia reportada · 03/12</strong><span>Light · informação publicada às 07h38</span></div>
 <div class="outage-area-list">
 <span class="outage-area">Tijuca <small>capital</small></span>
@@ -225,6 +228,7 @@ header h1{margin:0;font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;
 </div>
 <p class="outage-area-note">Sinais territoriais para teste de growth; a fonte não informa rua, quarteirão ou volume por bairro. Não são pins georreferenciados. <a href="./ocorrencias-temporal-02-12.html">Ver detalhes e fonte</a> · <a href="https://temporealrj.com/cidades-bairros-rio-sem-energia-temporal/">reportagem</a>.</p>
 </section>
+  </section>
   <section class="workspace">
     <div class="map-wrap"><div id="map" role="region" aria-label="Mapa de ocorrências por rua e bairro"></div><div id="tilewarn" class="tilewarn" hidden>O mapa de ruas não carregou. Verifique a conexão com a internet.</div></div>
     <aside>
