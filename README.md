@@ -263,3 +263,46 @@ Fontes: [Powercut — Estado do RJ](https://powercut.io/br/estado-do-rio-de-jane
 - Raio de 2 km não recalculado. **PDF não regenerado**, pois nenhum novo ponto definitivo foi aprovado.
 
 Fontes: [reclamação Enel — Fonte Limpa/Girassóis II](https://www.reclameaqui.com.br/enel-distribuicao-rio/fiquei-sem-luz-quase-o-mes-todo-e-a-enel-nao-resolve_vM7fCUhWqt-Z97SV/); [Lotecon — endereço de referência do Girassóis II](https://loteconempreendimentos.com.br/imovel/loteamento-girassois-ii/); [descrição imobiliária — 20 quadras e 16 ruas](https://www.rosanecastilhoimoveis.com.br/imovel/3632174/terreno-venda-araruama-rj-fonte-limpa); [reclamação Enel — Saquarema](https://www.reclameaqui.com.br/enel-distribuicao-rio/falta-de-luz-todos-os-dias-em-saquarema-rj-ja-perdi-eletrodomesticos_sL8CTpQ6OX488pxq/); [reclamação Light — quedas repetidas em rua não divulgada](https://www.reclameaqui.com.br/light-servicos-de-eletricidade/minha-rua-sofre-com-constantes-quedas-de-energia-e-a-concessionaria-nao-resolve_LQc3OCaRosbw1XpU/); [reclamação Light — Oceana Golf](https://www.reclameaqui.com.br/light-servicos-de-eletricidade/quatro-quedas-de-energia-em-tres-semanas-no-meu-apartamento_-MMqHpwux_UgsWmO/); [reclamação Light — Nilópolis](https://www.reclameaqui.com.br/light-servicos-de-eletricidade/minha-energia-esta-ruim-e-a-empresa-nao-resolve-o-problema-recorrente_FNzJ_W5ycWgvQItx/); [reclamação Light — baixa tensão por sete dias](https://www.reclameaqui.com.br/light-servicos-de-eletricidade/estou-ha-7-dias-sem-luz-e-a-tensao-esta-muito-baixa-a-light-nao-resolve_QOEQvGcWbmz4u-cj/); [Powercut — Estado do RJ](https://powercut.io/br/estado-do-rio-de-janeiro/); [Powercut — API](https://powercut.io/api/now.json); [Mapa oficial Enel](https://www.enel.com.br/pt/Informativos/mapa-falta-de-luz.html); [Mapa de Ocorrências Emergenciais da Light](https://www.light.com.br/SitePages/MapaDeOcorrenciasEmergenciais.aspx); [ANEEL — indicadores de distribuição](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/relatorios-e-indicadores/distribuicao); [INMET — aviso de tempestade de 23/11](https://avisos.inmet.gov.br/56476).
+
+
+---
+
+## Atualização de campo — 03/12/2026 (13h12 BRT)
+
+**Resultado cartográfico:** nenhum novo ponto foi promovido ao mapa ou ao Top 20 nesta rodada. O temporal de 02/12 produziu uma nova onda de interrupções, com locais de rua identificados em Tijuca, São Gonçalo e Niterói. As pistas foram acrescentadas à base de triagem; não foram inventadas coordenadas nem distribuídos totais municipais por bairro.
+
+### Ocorrência de grande escala — temporal de 02/12
+
+Balanço da Light às 20h14 de 02/12: 158.342 imóveis sem energia em quatro municípios — Rio de Janeiro (92.370), Duque de Caxias (34.933), Queimados (15.953) e Nova Iguaçu (15.086). O número é um retrato histórico, não o total ainda sem luz em 03/12. Fonte: [Correio da Manhã](https://www.correiodamanha.com.br/estado-do-rio/2026/12/340440-temporal-deixa-158-mil-imoveis-sem-luz-no-rj-mais-de-15-mil-em-nova-iguacu.html).
+
+### Pistas de rua adicionadas
+
+- **Tijuca — Rua Radmaker:** reportagem de 03/12 documenta árvores caídas sobre carros e informa equipes da Light/Enel trabalhando para normalizar energia após o temporal. A notícia não confirma o número de imóveis sem luz nesta rua nem a duração específica. [O Dia — fotos e reportagem](https://odia.ig.com.br/rio-de-janeiro/2026/12/7328254-fotos-rio-tem-mais-de-10-arvores-caidas-na-manha-seguinte-a-temporal.html).
+- **Tijuca — Rua Adolfo Mota:** árvore caída registrada na reportagem; não há confirmação de falta de energia no quarteirão.
+- **Tijuca — Rua Enaldo Cravo Peixoto, altura do Shopping Tijuca:** árvore caída registrada; não há número de imóveis ou duração individual.
+- **São Gonçalo — Rua da Feira, Centro de Alcântara:** relato de explosão de transformador e falta de energia no trecho. [ErreJota](https://errejotanoticias.com.br/bairros-de-sao-goncalo-seguem-sem-energia-apos-temporal/).
+- **São Gonçalo — Rua Sá Carvalho, nº 250, Condomínio Residencial Joaquim de Oliveira:** relato público de condomínio sem energia após o temporal; extensão para imóveis vizinhos não comprovada. [Notícias RJ](https://noticiarj.com/rj/sao-goncalo/noticia/2026/12/02/temporal-deixa-bairros-de-sao-goncalo-e-niteroi-sem-luz-e-derruba-arvores-6d7791).
+- **Niterói — Praça Leoni Ramos e entorno, São Domingos:** A Tribuna informa que o entorno permanecia sem energia desde 16h30 de 02/12, após queda de árvore nas proximidades. A matéria estima 8.672 imóveis sem energia em todo o município na manhã de 03/12; esse total não foi atribuído à praça. [A Tribuna](https://www.atribunarj.com.br/materia/chuva-deixa-milhares-sem-luz-e-afeta-abastecimento-em-niteroi-e-regiao).
+- **Niterói — Praia de São Francisco:** queda de árvore em frente a restaurante não identificado; interrupção no quarteirão não confirmada.
+
+### Pistas agregadas adicionadas
+
+- **São Gonçalo/Enel:** relatos em Alcântara, Gradim, Porto Novo, Porto da Madama, Covanca, Porto Velho, Barro Vermelho, Vista Alegre, Laranjal, Jardim Bom Retiro, Monjolos, Guaxindiba e Pita. A Enel informou normalização de 72% dos clientes afetados; não forneceu divisão por quarteirão. Fontes: [Enfoco](https://enfoco.com.br/noticias/regiao/sao-goncalo/sao-goncalo-sem-luz/) e [ErreJota](https://errejotanoticias.com.br/bairros-de-sao-goncalo-seguem-sem-energia-apos-temporal/).
+- **Duque de Caxias/Light:** Pilar, Jardim Primavera, Figueira, Saracuruna, Santa Cruz da Serra, Parque Paulista, Imbariê, Chácaras Arcampo e Parada Angélica tiveram interrupções relatadas em 02/12. Algumas localidades já mostravam normalização parcial às 13h30. Fonte: [Mundo Caxias](https://mundocaxias.com/noticia/falta-de-energia-atinge-bairros-de-duque-de-caxias-nesta-quarta-feira/).
+- **Capital/Light:** Tijuca, Jacarepaguá, Penha, Bangu, Campo Grande, Rocha, Guaratiba, Manguinhos, Madureira, Pilares e Guadalupe foram citados em relatos e/ou nota da concessionária. Houve protesto na Estrada do Magarça, em Guaratiba. Fontes: [Tempo Real RJ](https://temporealrj.com/cidades-bairros-rio-sem-energia-temporal/) e [Super Rádio Tupi](https://www.tupi.fm/rio/temporal-deixa-bairros-do-rio-sem-luz-e-afeta-abastecimento-de-agua-em-niteroi-e-sao-goncalo/).
+
+### Indicadores e qualidade
+
+- Powercut estadual: página indicava 668 faltas e 312.773 clientes às 03h de 03/12; agrega múltiplas distribuidoras e não representa o estado às 13h. [Painel](https://powercut.io/br/estado-do-rio-de-janeiro/).
+- Light: balanço às 20h14 de 02/12 com 158.342 imóveis em quatro municípios; não há desagregação por bairro.
+- Enel: comunicado de 02/12 informa impacto por temporal na Região Sul, Noroeste, Lagos, Serrana, São Gonçalo e Magé. [Enel](https://www.enel.com.br/).
+- Fotos de O Dia documentam as ruas da Tijuca; não há autorização de reutilização verificada, portanto nenhuma foto foi copiada para o projeto.
+- Fluxo de veículos/pedestres não estimado nesta rodada; visibilidade não foi inferida a partir das imagens.
+
+### Deduplicação e arquivos
+
+- As pistas foram acrescentadas a `dados/pistas_nao_verificadas.csv` como 11 linhas novas, incluindo ocorrências de rua, agregados territoriais e snapshots.
+- Não foram criadas coordenadas. Endereços e trechos foram mantidos como texto de referência até geocodificação verificável e confirmação do quarteirão.
+- `dados/pontos.csv`, `dados/pontos.geojson`, `dados/resumo_por_municipio.csv` e `index.html` não foram alterados.
+- O Top 20 e o raio de 2 km permanecem sem alteração.
+- PDF não regenerado porque não houve inclusão definitiva.
