@@ -332,3 +332,7 @@ O COR-Rio publicou endereços de quedas de árvores, alagamentos e bolsões d'á
 - O balanço Light de 92.370 imóveis sem energia na capital às 20h14 de 02/12 é municipal; não foi distribuído artificialmente entre bairros.
 
 Fontes: [COR-Rio — ocorrências detalhadas de 02/12](https://cor.rio/rio-em-estagio-2-equipes-da-prefeitura-atuam-em-ocorrencias-relacionadas-a-chuva-de-quarta-2-12/); [Agência Brasil — pontos com árvores sobre a rede elétrica](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuvas-afetam-metro-trens-urbanos-e-funcionamento-do-aeroporto-no-rio); [UOL — balanço de falta de luz na capital](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/02/temporal-provoca-alagamentos-e-deixa-milhares-de-imoveis-sem-luz-no-rio.ghtm).
+
+### Painel de triagem do temporal de 02/12
+
+Acesse a [página de ocorrências por trecho](./ocorrencias-temporal-02-12.html), com as pistas prioritárias, fontes e classificação de evidência.
