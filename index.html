@@ -162,21 +162,10 @@ header h1{margin:0;font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;
 }
 
 
-<style>
-.outage-areas{grid-column:1/-1;margin:2px 0 0;padding:9px 12px;background:#102536;border:1px solid #294454;border-left:3px solid #d99b28;border-radius:8px;box-shadow:none}
-.outage-areas-head strong{color:#f0c36f}
-.outage-areas-head span,.outage-area-note{color:#a9bdc8}
-.outage-area{background:#1b3446;border-color:#365264;color:#f3f7fa}
-.outage-area small{color:#b7c8d1}
-.outage-areas-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
-.outage-areas-head strong{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7a5010}
-.outage-areas-head span{font-size:10px;color:#647887}
-.outage-area-list{display:flex;gap:7px;flex-wrap:wrap}
-.outage-area{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;border-radius:7px;background:#fff7e8;border:1px solid #f0dfbf;color:#583c12;font-size:11px;font-weight:650}
-.outage-area small{font-size:9px;font-weight:500;color:#806b49}
-.outage-area-note{margin:7px 0 0;font-size:10px;color:#647887}
-@media(max-width:760px){.outage-areas{margin:0}.outage-area{font-size:10px;padding:5px 7px}}
-</style>
+
+/* Marcadores territoriais de falta de energia reportada (centroides aproximados) */
+.outage-area-label{background:#102638;border:1px solid #f4c45e;border-radius:4px;color:#fff1c4;padding:2px 5px;font:700 10px/1.2 "Public Sans",sans-serif;white-space:nowrap;box-shadow:0 1px 5px #0009}
+.outage-area-label:before{display:none}
 </style>
 </head>
 <body>
@@ -215,19 +204,7 @@ header h1{margin:0;font:700 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;
       <label class="chk" for="raio">Raio de análise</label><select id="raio" style="width:auto"><option value="0">Desligado</option><option value="500">500 m</option><option value="1000" selected>1 km</option><option value="1500">1,5 km</option><option value="2000">2 km</option></select>
       <button class="btn ghost" id="fit" type="button">Enquadrar mapa</button><span class="status" id="geo" role="status"></span>
     </div>
-<section class="outage-areas" aria-label="Áreas com falta de energia reportada hoje">
-<div class="outage-areas-head"><strong>Áreas com falta de energia reportada · 03/12</strong><span>Light · informação publicada às 07h38</span></div>
-<div class="outage-area-list">
-<span class="outage-area">Tijuca <small>capital</small></span>
-<span class="outage-area">Jacarepaguá <small>capital</small></span>
-<span class="outage-area">Penha <small>capital</small></span>
-<span class="outage-area">Bangu <small>capital</small></span>
-<span class="outage-area">Campo Grande <small>capital</small></span>
-<span class="outage-area">Nova Iguaçu <small>município</small></span>
-<span class="outage-area">Queimados <small>município</small></span>
-</div>
-<p class="outage-area-note">Sinais territoriais para teste de growth; a fonte não informa rua, quarteirão ou volume por bairro. Não são pins georreferenciados. <a href="./ocorrencias-temporal-02-12.html">Ver detalhes e fonte</a> · <a href="https://temporealrj.com/cidades-bairros-rio-sem-energia-temporal/">reportagem</a>.</p>
-</section>
+
   </section>
   <section class="workspace">
     <div class="map-wrap"><div id="map" role="region" aria-label="Mapa de ocorrências por rua e bairro"></div><div id="tilewarn" class="tilewarn" hidden>O mapa de ruas não carregou. Verifique a conexão com a internet.</div></div>
@@ -284,6 +261,24 @@ const municipalityBorders=L.geoJSON(municipalityFeatures,{style:{color:dark?'#6b
 let heat=L.heatLayer([],{radius:30,blur:24,maxZoom:14,minOpacity:.35,gradient:{.25:'#FCE8A6',.5:'#F7B23B',.7:'#E4651C',.88:'#B4271C',1:'#6E1422'}}).addTo(map);
 const markers=L.layerGroup().addTo(map);
 const rings=L.layerGroup().addTo(map);
+
+const outageAreasLayer=L.layerGroup().addTo(map);
+const outageAreas=[
+ {name:'Tijuca',city:'Rio de Janeiro',ll:[-22.93194,-43.22167],basis:'Referência pública da estação pluviométrica Tijuca; posição aproximada'},
+ {name:'Jacarepaguá',city:'Rio de Janeiro',ll:[-22.91250,-43.36472],basis:'Referência pública em Jacarepaguá/Tanque; posição aproximada'},
+ {name:'Penha',city:'Rio de Janeiro',ll:[-22.84444,-43.27528],basis:'Referência pública no Largo da Penha; posição aproximada'},
+ {name:'Bangu',city:'Rio de Janeiro',ll:[-22.88028,-43.46583],basis:'Referência pública no centro de Bangu; posição aproximada'},
+ {name:'Campo Grande',city:'Rio de Janeiro',ll:[-22.9030,-43.5617],basis:'Centro aproximado do bairro; endereço não divulgado'},
+ {name:'Nova Iguaçu',city:'Nova Iguaçu',ll:[-22.7592,-43.4511],basis:'Centro urbano aproximado do município; bairro não divulgado'},
+ {name:'Queimados',city:'Queimados',ll:[-22.7167,-43.5550],basis:'Centro urbano aproximado do município; bairro não divulgado'}
+];
+outageAreas.forEach(area=>{
+ const marker=L.circleMarker(area.ll,{radius:9,color:'#fff2c5',weight:2,fillColor:'#f2ad35',fillOpacity:.98});
+ marker.bindTooltip(area.name,{permanent:true,direction:'top',offset:[0,-7],className:'outage-area-label'});
+ marker.bindPopup('<b>'+area.name+'</b><br>Falta de energia reportada em 03/12/2026<br><small>Área aproximada — não representa rua ou quarteirão.</small><br><small>'+area.basis+'</small><br><a href="https://temporealrj.com/cidades-bairros-rio-sem-energia-temporal/" target="_blank" rel="noopener">Fonte da reportagem</a>');
+ outageAreasLayer.addLayer(marker);
+});
+
 const RJ_BOUNDS=[[-23.4,-44.95],[-20.7,-40.9]];
 const miniMap=L.map('heatmapMini',{zoomControl:false,attributionControl:false,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false,zoomSnap:0.1,minZoom:5,maxZoom:7}).fitBounds(RJ_BOUNDS,{padding:[3,3],animate:false});
 miniMap.setMaxBounds(RJ_BOUNDS);
