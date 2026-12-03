@@ -306,3 +306,29 @@ Balanço da Light às 20h14 de 02/12: 158.342 imóveis sem energia em quatro mun
 - `dados/pontos.csv`, `dados/pontos.geojson`, `dados/resumo_por_municipio.csv` e `index.html` não foram alterados.
 - O Top 20 e o raio de 2 km permanecem sem alteração.
 - PDF não regenerado porque não houve inclusão definitiva.
+
+---
+
+## Complemento urgente — chuva de 02/12/2026 (revisão em 03/12/2026)
+
+**Correção de cobertura:** a triagem anterior não individualizou todos os locais publicados pelo COR-Rio e pela Agência Brasil. Esta revisão incorpora trechos adicionais da capital em que foi noticiada queda de árvore sobre a rede elétrica, sem afirmar que cada trecho teve interrupção confirmada.
+
+### Pontos prioritários — árvore sobre rede elétrica
+
+A Agência Brasil listou dez locais com árvores caídas sobre a rede de energia. Três trechos da Tijuca (Rua Radmaker, Rua Adolfo Mota e Rua Engenheiro Enaldo Cravo Peixoto) já constavam da atualização anterior. Foram acrescentadas oito pistas adicionais: Avenida Francisco Bicalho, altura do DETRAN (Santo Cristo); Avenida Trinta e Um de Março, altura da Rua Eleone de Almeida (Catumbi); Rua Barão de Mesquita, altura da Rua Major Ávila (Grajaú); Rua Nicarágua, próximo à Rua do Couto (Penha); Rua Mauro, altura da Avenida Brasil (Vigário Geral); Rua Flora Lobo, altura do Parque Ary Barroso (Penha Circular); Rua dos Limadores, nº 1258 (Bangu); e Rua Teixeira Franco, nº 61 (Ramos).
+
+A fonte confirma árvore sobre a rede elétrica, não a duração nem a quantidade de imóveis sem luz em cada quarteirão. Portanto, são **pistas prioritárias para validação**, não apagões individualmente confirmados.
+
+### Cruzamento com o COR-Rio
+
+O COR-Rio publicou endereços de quedas de árvores, alagamentos e bolsões d'água entre 16h25 e 23h40 de 02/12. Esses dados permitem localizar impactos por trecho e orientar a checagem, mas queda de árvore em via pública ou alagamento, isoladamente, não prova interrupção de energia. As ocorrências sem relação documentada com a rede permanecem classificadas como contexto secundário, não como pontos de apagão.
+
+### Regras de uso comercial e cartográfico
+
+- Prioridade A: árvore explicitamente reportada sobre a rede elétrica — verificar concessionária, duração e quarteirão.
+- Prioridade B: queda de árvore em via pública — sinal de risco, sem confirmação de falha elétrica.
+- Contexto: alagamento/bolsão d'água — não usar como indicador de apagão sem evidência adicional.
+- Nenhuma coordenada foi inferida. As novas linhas permanecem na base de pistas, fora da camada de pontos confirmados e do Top 20 até geocodificação e validação de quarteirão.
+- O balanço Light de 92.370 imóveis sem energia na capital às 20h14 de 02/12 é municipal; não foi distribuído artificialmente entre bairros.
+
+Fontes: [COR-Rio — ocorrências detalhadas de 02/12](https://cor.rio/rio-em-estagio-2-equipes-da-prefeitura-atuam-em-ocorrencias-relacionadas-a-chuva-de-quarta-2-12/); [Agência Brasil — pontos com árvores sobre a rede elétrica](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuvas-afetam-metro-trens-urbanos-e-funcionamento-do-aeroporto-no-rio); [UOL — balanço de falta de luz na capital](https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/02/temporal-provoca-alagamentos-e-deixa-milhares-de-imoveis-sem-luz-no-rio.ghtm).
