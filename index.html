@@ -262,23 +262,6 @@ let heat=L.heatLayer([],{radius:30,blur:24,maxZoom:14,minOpacity:.35,gradient:{.
 const markers=L.layerGroup().addTo(map);
 const rings=L.layerGroup().addTo(map);
 
-const outageAreasLayer=L.layerGroup().addTo(map);
-const outageAreas=[
- {name:'Tijuca',city:'Rio de Janeiro',ll:[-22.9267,-43.2331],basis:'Referência urbana aproximada na Praça Saens Peña; não representa endereço ou quarteirão com interrupção confirmada'},
- {name:'Jacarepaguá',city:'Rio de Janeiro',ll:[-22.91250,-43.36472],basis:'Referência pública em Jacarepaguá/Tanque; posição aproximada'},
- {name:'Penha',city:'Rio de Janeiro',ll:[-22.84444,-43.27528],basis:'Referência pública no Largo da Penha; posição aproximada'},
- {name:'Bangu',city:'Rio de Janeiro',ll:[-22.88028,-43.46583],basis:'Referência pública no centro de Bangu; posição aproximada'},
- {name:'Campo Grande',city:'Rio de Janeiro',ll:[-22.9030,-43.5617],basis:'Centro aproximado do bairro; endereço não divulgado'},
- {name:'Nova Iguaçu',city:'Nova Iguaçu',ll:[-22.7592,-43.4511],basis:'Centro urbano aproximado do município; bairro não divulgado'},
- {name:'Queimados',city:'Queimados',ll:[-22.7167,-43.5550],basis:'Centro urbano aproximado do município; bairro não divulgado'}
-];
-outageAreas.forEach(area=>{
- const marker=L.circleMarker(area.ll,{radius:9,color:'#fff2c5',weight:2,fillColor:'#f2ad35',fillOpacity:.98});
- marker.bindTooltip(area.name,{permanent:true,direction:'top',offset:[0,-7],className:'outage-area-label'});
- marker.bindPopup('<b>'+area.name+'</b><br>Falta de energia reportada em 03/12/2026<br><small>Área aproximada — não representa rua ou quarteirão.</small><br><small>'+area.basis+'</small><br><a href="https://temporealrj.com/cidades-bairros-rio-sem-energia-temporal/" target="_blank" rel="noopener">Fonte da reportagem</a>');
- outageAreasLayer.addLayer(marker);
-});
-
 const RJ_BOUNDS=[[-23.4,-44.95],[-20.7,-40.9]];
 const miniMap=L.map('heatmapMini',{zoomControl:false,attributionControl:false,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false,zoomSnap:0.1,minZoom:5,maxZoom:7}).fitBounds(RJ_BOUNDS,{padding:[3,3],animate:false});
 miniMap.setMaxBounds(RJ_BOUNDS);
